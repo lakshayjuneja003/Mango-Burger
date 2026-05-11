@@ -35,7 +35,6 @@ export function FoodCard({
       whileHover={{ y: -8, boxShadow: 'var(--shadow-hover)' }}
       transition={{ duration: 0.2 }}
       className="bg-[var(--card)] rounded-[var(--radius-md)] overflow-hidden shadow-[var(--shadow-light)] cursor-pointer"
-      onClick={onClick}
       role="button"
       tabIndex={0}
       onKeyDown={(e) => {
