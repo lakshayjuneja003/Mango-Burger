@@ -98,7 +98,6 @@ export function Home() {
                 key={item.id}
                 {...item}
                 onAddToCart={() => addToCart(item)}
-                onClick={() => window.location.href = `/product/${item.id}`}
               />
             ))}
           </div>
